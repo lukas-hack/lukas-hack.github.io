@@ -18,7 +18,7 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 <details><summary markdown="span"><font size=2> New <a href="https://dutchbusinesspanel.nl/assets/reports/dbp-report-october-2026.pdf" target="_blank">Dutch Business Panel Report</a> on monetary policy and borrowing conditions in the Netherlands.  </font></summary></details>
 
-<details><summary markdown="span"><font size=2> Upcoming conferences: Macroeconomic Policy Conference (Gerzensee, October)
+<details><summary markdown="span"><font size=2> Updated working paper: <a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank">[Ungated (Current Version)]</a> 
 </font></summary></details>
 
 <!--
@@ -101,14 +101,14 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 <details>
   <summary markdown="span"><font color="blue">Loanly Governments</font> [abstract]
 
-  (with <a href="https://sites.google.com/view/lukas-diebold" target="_blank">Lukas Diebold</a>, August 2026) <br />
+  (with <a href="https://sites.google.com/view/lukas-diebold" target="_blank">Lukas Diebold</a>, November 2026) <br />
   <b> <i>Prepared for the NBER International Seminar on Macroeconomics</i> </b> <br />
   <b> <i>Journal of International Economics, revise and resubmit </i> </b> 
   </summary>
   
   | **Abstract**          |
   |:---------------------------|
-  |  We compile a new dataset on government liabilities by instrument for 33 advanced economies and document that a substantial share of government debt consists of loans rather than bonds. To study governments' loan-bond portfolio choice, we exploit high-frequency variation in bond yields around sovereign credit rating announcements, which shift the demand for government liabilities. Our analysis yields three main findings. First, increasing bond yields cause the government to substitute from bond to loan-based borrowing. Second, this substitution is mirrored by foreign creditors, who reduce their direct bond holdings and increasingly provide funding indirectly through domestic bank loans. Third, this shift toward domestic bank loans is associated with elevated levels of financial distress. Finally, we discuss how these findings can be rationalized when repatriating government debt through domestic banks reduces sovereign default risk. This mitigates the initial bond yield increase, albeit at the expense of higher bank balance sheet risk.|
+  |  We compile a new dataset on government liabilities by instrument for 33 advanced economies and document that a substantial share of government debt consists of loans rather than bonds. Exploiting high-frequency variation in sovereign bond yields around sovereign credit rating announcements, we show that yield increases cause governments to substitute from bond to loan-based financing. This effect strengthens in the capacity of the domestic financial sector, which provides additional loans to the government. The reduction in bond financing is mirrored by reduced bond holdings of the foreign sector. The foreign sector, however, continues to finance the government indirectly by increasing its investment in the domestic financial sector. This exposes the domestic financial sector to greater balance sheet risk, raising financial stability concerns, a prediction for which we provide additional empirical support.|
   
  </details>
 <a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
