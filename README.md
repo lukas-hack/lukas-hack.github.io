@@ -34,6 +34,32 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 ### Publications:
 
 <details>
+  <summary markdown="span"><font color="blue">Identification of Systematic Monetary Policy</font> [abstract]
+    
+  (with <a href="https://sites.google.com/site/istrefiklodiana/" target="_blank">Klodiana Istrefi</a> and <a href="https://matthias-meier-econ.github.io/" target="_blank">Matthias Meier</a>, October 2026) <br />
+  <b> <i>Review of Economic Studies, accepted </i> </b> </summary>
+  
+  | **Abstract**          |
+  |:---------------------------|
+  | We propose a novel identification design to estimate the causal effects of systematic monetary policy on the propagation of macroeconomic shocks. The design combines (i)~a time-varying measure of systematic monetary policy based on the historical composition of hawks and doves in the Federal Open Market Committee (FOMC) with (ii) an instrument that leverages the mechanical FOMC rotation of voting rights. We apply our design to study the effects of government spending shocks. We find fiscal multipliers between two and three when the FOMC is dovish and below zero when it is hawkish. Narrative evidence from historical FOMC records corroborates our findings. |
+  
+ </details>
+  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
+  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP_Note.pdf" target="_blank"><u>[Companion Note]</u></a> 
+  <a href="https://cepr.org/publications/dp17999" target="_blank"><u>[CEPR DP]</u></a> 
+  <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2851~4d974d2c78.en.pdf?4cd7ee5d83a40ae84b8c09a27d7f80fa" target="_blank"><u>[ECB WP]</u></a> 
+  <a href="https://cepr.org/voxeu/columns/hawkish-or-dovish-central-bankers-different-flocks-and-fiscal-shocks" target="_blank"><u>[Vox EU]</u></a> 
+  <a href="https://www.ecb.europa.eu/pub/economic-research/resbull/2023/html/ecb.rb231219~159bb78c3e.en.html" target="_blank"><u>[ECB Research Bulletin]</u></a> 
+  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP_SUERF.pdf" target="_blank"><u>[SUERF Policy Brief]</u></a> 
+  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP.txt" target="_blank"><u>[BibTex]</u></a>
+<br> 
+
+
+----
+
+
+
+<details>
   <summary markdown="span"><font color="blue">Import Tariffs and the Systematic Response of Monetary Policy</font> [abstract]
 
   (with <a href="https://sites.google.com/view/alessandrofranconi" target="_blank">Alessandro Franconi</a>, November 2026) <br /> <b> <i>Review of Economics and Statistics, accepted </i> </b> </summary>
@@ -74,29 +100,6 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 <!--<font color="gray"><i><small>&diams; Click title to see abstract.</small></i></font> --> 
 ### Working papers:
-<details>
-  <summary markdown="span"><font color="blue">Identification of Systematic Monetary Policy</font> [abstract]
-    
-  (with <a href="https://sites.google.com/site/istrefiklodiana/" target="_blank">Klodiana Istrefi</a> and <a href="https://matthias-meier-econ.github.io/" target="_blank">Matthias Meier</a>, October 2026) <br />
-  <b> <i>Review of Economic Studies, cond. accepted </i> </b> </summary>
-  
-  | **Abstract**          |
-  |:---------------------------|
-  | We propose a novel identification design to estimate the causal effects of systematic monetary policy on the propagation of macroeconomic shocks. The design combines (i)~a time-varying measure of systematic monetary policy based on the historical composition of hawks and doves in the Federal Open Market Committee (FOMC) with (ii) an instrument that leverages the mechanical FOMC rotation of voting rights. We apply our design to study the effects of government spending shocks. We find fiscal multipliers between two and three when the FOMC is dovish and below zero when it is hawkish. Narrative evidence from historical FOMC records corroborates our findings. |
-  
- </details>
-  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
-  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP_Note.pdf" target="_blank"><u>[Companion Note]</u></a> 
-  <a href="https://cepr.org/publications/dp17999" target="_blank"><u>[CEPR DP]</u></a> 
-  <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2851~4d974d2c78.en.pdf?4cd7ee5d83a40ae84b8c09a27d7f80fa" target="_blank"><u>[ECB WP]</u></a> 
-  <a href="https://cepr.org/voxeu/columns/hawkish-or-dovish-central-bankers-different-flocks-and-fiscal-shocks" target="_blank"><u>[Vox EU]</u></a> 
-  <a href="https://www.ecb.europa.eu/pub/economic-research/resbull/2023/html/ecb.rb231219~159bb78c3e.en.html" target="_blank"><u>[ECB Research Bulletin]</u></a> 
-  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP_SUERF.pdf" target="_blank"><u>[SUERF Policy Brief]</u></a> 
-  <a href="https://lukas-hack.github.io/files/sysmp/HIM_SysMP.txt" target="_blank"><u>[BibTex]</u></a>
-<br> 
-
-
-----
 
 <details>
   <summary markdown="span"><font color="blue">Loanly Governments</font> [abstract]
