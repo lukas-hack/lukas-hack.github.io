@@ -16,7 +16,7 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 ### News and Upcoming Talks:
 
-<details><summary markdown="span"><font size=2> New <a href="https://dutchbusinesspanel.nl/assets/reports/dbp-report-october-2026.pdf" target="_blank">Dutch Business Panel Report</a> on monetary policy and borrowing conditions in the Netherlands.  </font></summary></details>
+<details><summary markdown="span"><font size=2> New <a href="https://doi.org/10.25521/dbp-2026-Q4" target="_blank">Dutch Business Panel Report</a> on AI and the economy in the Netherlands.  </font></summary></details>
 
 <details><summary markdown="span"><font size=2> Updated working paper: <a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank">Loanly Governments</a>. 
 </font></summary></details>
