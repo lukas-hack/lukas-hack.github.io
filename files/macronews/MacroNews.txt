@@ -1,4 +1,4 @@
-@techreport{HRA2024,
+@techreport{HRA2025,
   author={Hack, Lukas and Rostam-Afschar, Davud},
   title={Which Macroeconomic News Matters for Price-Setting?},
   year={2025},
