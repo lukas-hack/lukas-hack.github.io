@@ -193,7 +193,7 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
   
 </details>
 <a href="https://lukas-hack.github.io/files/mpi/MPI.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
-<!--<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4944988" target="_blank"><u>[SSRN]</u></a>-->
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7871840" target="_blank"><u>[SSRN]</u></a>
 <a href="https://lukas-hack.github.io/files/mpi/MPI.txt" target="_blank"><u>[BibTex]</u></a>
 
 
