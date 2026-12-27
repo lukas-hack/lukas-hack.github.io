@@ -2,5 +2,5 @@
   author={Hack, Lukas and Rostam-Afschar, Davud},
   title={Intertemporal Marginal Propensities to Invest},
   year={2026},
-  type = {Available at SSRN}
+  type = {Available at SSRN 7871840}
 }
