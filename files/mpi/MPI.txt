@@ -1,0 +1,6 @@
+@techreport{HRA2026,
+  author={Hack, Lukas and Rostam-Afschar, Davud},
+  title={Intertemporal Marginal Propensities to Invest},
+  year={2026},
+  type = {Available at SSRN}
+}
