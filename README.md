@@ -16,6 +16,9 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 ### News and Upcoming Talks:
 
+<details><summary markdown="span"><font size=2> New working paper: <a href="https://lukas-hack.github.io/files/mpi/MPI.pdf" target="_blank">Intertemporal Marginal Propensities to Invest</a>. 
+</font></summary></details>
+
 <details><summary markdown="span"><font size=2> New <a href="https://doi.org/10.25521/dbp-2026-Q4" target="_blank">Dutch Business Panel Report</a> on AI and the economy in the Netherlands.  </font></summary></details>
 
 <details><summary markdown="span"><font size=2> Updated working paper: <a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank">Loanly Governments</a>. 
@@ -175,6 +178,29 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 ----
 
+
+
+
+
+ <details>
+  <summary markdown="span"><font color="blue">Intertemporal Marginal Propensities to Invest</font> [abstract]
+    
+  (with <a href="https://rostam-afschar.de/" target="_blank">Davud Rostam-Afschar</a>, December 2026)  </summary>
+  
+  | **Abstract**          |
+  |:---------------------------|
+  | We identify (intertemporal) marginal propensities to invest, (i)MPIs, using a representative survey of German firms combined with randomly assigned hypothetical scenarios. In these scenarios, firms are asked about their investment response to an exogenous cash windfall, paid out either immediately or with a delay of 6 months. Across payment schedules, the average MPI is $26.5\%$. An immediate payment yields an iMPI of $17.7$\% over the first 6 months and $8.6$\% over months 7 to 12. In contrast, a payment due in 6 months yields similarly sized iMPIs of about 13\% for both response horizons. In both cases, all investment materializes within a year. We provide additional evidence on size and sign dependence and determinants of (i)MPIs. Finally, we compare our estimates to a standard heterogeneous-firm model. |
+  
+</details>
+<a href="https://lukas-hack.github.io/files/mpi/MPI.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
+<!--<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4944988" target="_blank"><u>[SSRN]</u></a>-->
+<a href="https://lukas-hack.github.io/files/mpi/MPI.txt" target="_blank"><u>[BibTex]</u></a>
+
+
+
+
+
+----
 
 
 
