@@ -37,6 +37,30 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 ### Publications:
 
 <details>
+  <summary markdown="span"><font color="blue">Loanly Governments</font> [abstract]
+
+  (with <a href="https://sites.google.com/view/lukas-diebold" target="_blank">Lukas Diebold</a>, November 2026) <br />
+  <b> <i>Prepared for the NBER International Seminar on Macroeconomics</i> </b> <br />
+  <b> <i>Journal of International Economics, accepted </i> </b> 
+  </summary>
+  
+  | **Abstract**          |
+  |:---------------------------|
+  |  We compile a new dataset on government liabilities by instrument for 33 advanced economies and document that a substantial share of government debt consists of loans rather than bonds. Exploiting high-frequency variation in sovereign bond yields around sovereign credit rating announcements, we show that yield increases cause governments to substitute from bond to loan-based financing. This effect strengthens in the capacity of the domestic financial sector, which provides additional loans to the government. The reduction in bond financing is mirrored by reduced bond holdings of the foreign sector. The foreign sector, however, continues to finance the government indirectly by increasing its investment in the domestic financial sector. This exposes the domestic financial sector to greater balance sheet risk, raising financial stability concerns, a prediction for which we provide additional empirical support.|
+  
+ </details>
+<a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6155486" target="_blank">[SSRN]</a>
+<a href="https://www.nber.org/conferences/international-seminar-macroeconomics-2026" target="_blank">[NBER ISOM 2026]</a>
+<a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.txt" target="_blank"><u>[BibTex]</u></a>
+
+
+
+----
+
+
+
+<details>
   <summary markdown="span"><font color="blue">Identification of Systematic Monetary Policy</font> [abstract]
     
   (with <a href="https://sites.google.com/site/istrefiklodiana/" target="_blank">Klodiana Istrefi</a> and <a href="https://matthias-meier-econ.github.io/" target="_blank">Matthias Meier</a>, November 2026) <br />
@@ -104,28 +128,6 @@ I am also a Guest Researcher at <a href="https://ethz.ch/en.html" target="_blank
 
 <!--<font color="gray"><i><small>&diams; Click title to see abstract.</small></i></font> --> 
 ### Working papers:
-
-<details>
-  <summary markdown="span"><font color="blue">Loanly Governments</font> [abstract]
-
-  (with <a href="https://sites.google.com/view/lukas-diebold" target="_blank">Lukas Diebold</a>, November 2026) <br />
-  <b> <i>Prepared for the NBER International Seminar on Macroeconomics</i> </b> <br />
-  <b> <i>Journal of International Economics, revise and resubmit </i> </b> 
-  </summary>
-  
-  | **Abstract**          |
-  |:---------------------------|
-  |  We compile a new dataset on government liabilities by instrument for 33 advanced economies and document that a substantial share of government debt consists of loans rather than bonds. Exploiting high-frequency variation in sovereign bond yields around sovereign credit rating announcements, we show that yield increases cause governments to substitute from bond to loan-based financing. This effect strengthens in the capacity of the domestic financial sector, which provides additional loans to the government. The reduction in bond financing is mirrored by reduced bond holdings of the foreign sector. The foreign sector, however, continues to finance the government indirectly by increasing its investment in the domestic financial sector. This exposes the domestic financial sector to greater balance sheet risk, raising financial stability concerns, a prediction for which we provide additional empirical support.|
-  
- </details>
-<a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.pdf" target="_blank"><u>[Ungated (Current Version)]</u></a> 
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6155486" target="_blank">[SSRN]</a>
-<a href="https://www.nber.org/conferences/international-seminar-macroeconomics-2026" target="_blank">[NBER ISOM 2026]</a>
-<a href="https://lukas-hack.github.io/files/loanlygovt/LoanlyGovernments.txt" target="_blank"><u>[BibTex]</u></a>
-
-
-
-----
 
 
 
